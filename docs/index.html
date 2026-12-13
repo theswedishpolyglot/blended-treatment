@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Testversion · Psykologkontakt</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; min-height: 100dvh; display: grid; place-items: center; padding: 1.5rem; background: #f3f5ef; color: #173c34; font: 1rem/1.5 system-ui, sans-serif }
+    main { width: min(100%, 28rem); padding: clamp(1.25rem, 5vw, 2.25rem); background: white; border: 1px solid #c9d6cb; border-radius: 1rem }
+    h1 { margin: .25rem 0 1rem; line-height: 1.15 }
+    p { margin: 0 0 1rem }
+    label { display: block; font-weight: 600 }
+    input, button { margin-top: .5rem; padding: .65rem .8rem; font: inherit; border-radius: .4rem }
+    input { width: 100%; border: 1px solid #59756b }
+    button { border: 1px solid #173c34; background: #173c34; color: white; cursor: pointer }
+    button:disabled { opacity: .6; cursor: wait }
+    #status { margin: .75rem 0 0 }
+  </style>
+  <script defer src="preview.js?v=2"></script>
+</head>
+<body>
+  <main>
+    <p>Psykologkontakt</p>
+    <h1>Öppna testversionen</h1>
+    <p>Använd lösenordet för testversionen. Testa med fiktiva uppgifter.</p>
+    <form id="preview-login">
+      <label for="preview-password">Lösenord för testversionen</label>
+      <input id="preview-password" type="password" required autocomplete="off">
+      <button type="submit" disabled>Öppna testversionen</button>
+      <p role="status" id="status"></p>
+    </form>
+    <noscript><p>Aktivera JavaScript för att öppna testversionen.</p></noscript>
+  </main>
+</body>
+</html>
