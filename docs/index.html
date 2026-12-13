@@ -13,12 +13,15 @@
     p { margin: 0 0 1rem }
     label { display: block; font-weight: 600 }
     input, button { margin-top: .5rem; padding: .65rem .8rem; font: inherit; border-radius: .4rem }
-    input { width: 100%; border: 1px solid #59756b }
+    input[type=password] { width: 100%; border: 1px solid #59756b }
+    .remember { display: flex; align-items: baseline; gap: .55rem; margin-top: .75rem }
+    .remember input { margin: 0 }
+    .hint { margin: .25rem 0 .4rem; font-size: .9rem }
     button { border: 1px solid #173c34; background: #173c34; color: white; cursor: pointer }
     button:disabled { opacity: .6; cursor: wait }
     #status { margin: .75rem 0 0 }
   </style>
-  <script defer src="preview.js?v=2"></script>
+  <script defer src="preview.js?v=3"></script>
 </head>
 <body>
   <main>
@@ -28,6 +31,8 @@
     <form id="preview-login">
       <label for="preview-password">Lösenord för testversionen</label>
       <input id="preview-password" type="password" required autocomplete="off">
+      <label class="remember"><input id="remember-preview" type="checkbox" aria-describedby="remember-preview-help"> Håll testversionen inloggad</label>
+      <p class="hint" id="remember-preview-help">Välj det här bara på en enhet och webbläsare som du själv använder.</p>
       <button type="submit" disabled>Öppna testversionen</button>
       <p role="status" id="status"></p>
     </form>
