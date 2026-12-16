@@ -18,22 +18,25 @@
     .remember input { margin: 0 }
     .hint { margin: .25rem 0 .4rem; font-size: .9rem }
     button { border: 1px solid #173c34; background: #173c34; color: white; cursor: pointer }
+    .download { background: white; color: #173c34 }
     button:disabled { opacity: .6; cursor: wait }
     #status { margin: .75rem 0 0 }
+    [hidden] { display: none }
   </style>
-  <script defer src="preview.js?v=3"></script>
+  <script defer id="preview-script" src="preview.js?v=4"></script>
 </head>
 <body>
   <main>
     <p>Psykologkontakt</p>
     <h1>Öppna testversionen</h1>
-    <p>Använd lösenordet för testversionen. Testa med fiktiva uppgifter.</p>
+    <p id="preview-intro">Använd lösenordet för testversionen. Testa med fiktiva uppgifter.</p>
     <form id="preview-login">
       <label for="preview-password">Lösenord för testversionen</label>
       <input id="preview-password" type="password" required autocomplete="off">
       <label class="remember"><input id="remember-preview" type="checkbox" aria-describedby="remember-preview-help"> Håll testversionen inloggad</label>
       <p class="hint" id="remember-preview-help">Välj det här bara på en enhet och webbläsare som du själv använder.</p>
       <button type="submit" disabled>Öppna testversionen</button>
+      <button type="submit" class="download" id="download-preview" disabled>Ladda ner HTML för offlinebruk</button>
       <p role="status" id="status"></p>
     </form>
     <noscript><p>Aktivera JavaScript för att öppna testversionen.</p></noscript>
